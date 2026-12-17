@@ -1,0 +1,17 @@
+﻿# Secrets & API Keys
+.env
+config.py
+
+# Python Virtual Environment & Cache
+venv/
+__pycache__/
+*.py[cod]
+
+# Local Databases, Chat Logs, Uploads & Screenshots
+memory/*.db
+*.db
+chat_history/
+uploads/
+contacts.vcf
+screenshot.png
+*.log
